@@ -77,5 +77,6 @@ public class User {
 
 	    private LocalDateTime updatedAt = LocalDateTime.now();
 
+	    // Getters and Setters
 	}
 
